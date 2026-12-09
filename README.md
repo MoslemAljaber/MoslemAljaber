@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2a20,50:153e2e,100:13263d&height=190&section=header&text=Hi%2C%20I'm%20Moslem%20%F0%9F%91%8B&fontSize=44&fontColor=e6edf3&fontAlignY=38&desc=Computer%20Engineering%20Student%20%E2%80%A2%20Web%20%2B%203D%20Developer&descSize=16&descAlignY=62&animation=none" width="100%" alt="Header Banner" />
 
-  <a href="https://github.com/mjpax1383">
+  <a href="https://github.com/MoslemAljaber">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=3DDC97&center=true&vCenter=true&width=640&lines=Building+interactive+web+%2B+3D+experiences+with+Three.js;Shipping+Node.js%2C+TypeScript+%2B+Cloudflare+Workers;Scripting+automation+%2B+tools+in+Lua;Computer+Engineering+Student+%E2%80%A2+Tech+Enthusiast" alt="Typing SVG" />
   </a>
 
@@ -24,7 +24,7 @@
         <li>🌐 Building fast front-ends and <b>3D web experiences</b> using <code>HTML</code>, <code>JavaScript</code>, <code>TypeScript</code>, and <code>Three.js</code>.</li>
         <li>⚙️ Crafting back-end services, APIs, and edge automation with <code>Node.js</code> and <b>Cloudflare Workers</b>.</li>
         <li>🌙 Writing lightweight scripts and automation logic in <code>Lua</code>.</li>
-        <li>🚀 Creator of <a href="https://github.com/mjpax1383/NargolVPN"><b>NargolVPN</b></a> — an automated, serverless proxy verifier powered by Xray-core, D1, and GitHub Actions.</li>
+        <li>🚀 Creator of <a href="https://github.com/MoslemAljaber/NargolVPN"><b>NargolVPN</b></a> — an automated, serverless proxy verifier powered by Xray-core, D1, and GitHub Actions.</li>
       </ul>
     </td>
     <td width="42%" valign="top">
